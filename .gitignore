@@ -1,0 +1,49 @@
+# Environment & secrets
+.env
+*.env.*
+!.env.example
+
+# Claude Code local config
+.claude/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# IDEs
+.vscode/
+.idea/
+*.code-workspace
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Streamlit — keep config.toml, exclude secrets
+.streamlit/secrets.toml
+
+# Evaluation / conversation exports
+eval_report_*.json
+conversation_*.json
+
+# Logs
+*.log
